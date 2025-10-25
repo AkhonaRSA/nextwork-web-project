@@ -1,0 +1,10 @@
+{
+  "files.watcherExclude": {
+    "**/target/**": true,
+    "**/.m2/**": true
+  },
+  "files.exclude": {
+    "**/target": true,
+    "**/.m2": true
+  }
+}
